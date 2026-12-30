@@ -25,6 +25,7 @@ On an iPhone, open the page in Safari, tap Share, then Add to Home Screen, to pl
 
 - It draws with WebGPU where the browser has it, and falls back to a software renderer where it does not.
 - Progress is saved in the browser on each device.
+- The art is drawn when the page opens, so the first screen takes a little while to appear.
 - It is a static page with no build step. To run it yourself, serve this folder from any web server.
 
 ## Credits
